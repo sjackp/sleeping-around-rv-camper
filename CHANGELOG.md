@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.3
+
+**Fixed**
+- Fixed the mod not starting on larp-more-better 0.9.
+
+**To update:** Close the game and replace `rvcamp.dll`. Keep `rvcamp.ini`, which holds your settings.
+
 ## v0.9.2
 
 **New**
