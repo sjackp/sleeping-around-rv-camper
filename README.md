@@ -6,6 +6,8 @@ This mod lets you own and live in the game's campers. Register and customize the
 
 [**Download**](https://github.com/sjackp/sleeping-around-rv-camper/releases/latest) · [Install](#install) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
+On Linux with PengVIn? Get the PengVIn build from the [Releases page](https://github.com/sjackp/sleeping-around-rv-camper/releases/tag/pengvin-v0.9.2).
+
 </div>
 
 <!-- photos -->
